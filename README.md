@@ -1,6 +1,9 @@
 # AICT Lab 8 - Git and GitHub
 
 Student: Farwa Mumtaz
+
+Student: Farwa Mumtaz(BSAI)
+
 Section: BSAI FALL 2026
 
 ## About
